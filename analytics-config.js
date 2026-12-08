@@ -12,8 +12,8 @@
  *
  * 两个都留空 = 完全关闭：不加载任何 Google 脚本、不发请求、不写 cookie。
  */
-window.GTM_CONTAINER_ID = 'GTM-5FXGG4JX';   // 与课程站同一个容器，GA4 报表按主机名可拆开
-window.GA_MEASUREMENT_ID = '';              // 若改用 GA4 直连，填 G- 开头的 ID
+window.GTM_CONTAINER_ID = '';               // 已停用：与下面的 GA4 直连同时开会重复计数
+window.GA_MEASUREMENT_ID = 'G-G4NJJMM5V8';  // GA4 直连（当前生效）
 
 // 调试：true 时在控制台打印加载状态
 window.GA_DEBUG = false;
