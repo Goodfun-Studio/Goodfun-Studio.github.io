@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Google 广告检索器需要能抓取全站
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://goodfun.studio/sitemap.xml

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://goodfun.studio/</loc><priority>1.0</priority></url>
+  <url><loc>https://goodfun.studio/privacy.html</loc><priority>0.3</priority></url>
+  <url><loc>https://goodfun.studio/inventory-checkup.html</loc><priority>0.7</priority></url>
+  <url><loc>https://goodfun.studio/notes/legacy-system-rescue.html</loc><priority>0.6</priority></url>
+  <url><loc>https://goodfun.studio/notes/inventory-analysis-pitfalls.html</loc><priority>0.6</priority></url>
+  <url><loc>https://goodfun.studio/notes/raft-agent-local-ollama.html</loc><priority>0.6</priority></url>
+  <url><loc>https://goodfun.studio/notes/investment-tracker-architecture.html</loc><priority>0.6</priority></url>
+  <url><loc>https://goodfun.studio/notes/system-governance-boundaries.html</loc><priority>0.6</priority></url>
+  <url><loc>https://goodfun.studio/notes/scorm-in-miniprogram.html</loc><priority>0.6</priority></url>
+  <url><loc>https://course.goodfun.studio/</loc><priority>0.9</priority></url>
+  <url><loc>https://course.goodfun.studio/algorithms/</loc><priority>0.9</priority></url>
+  <url><loc>https://course.goodfun.studio/algorithms/ch01/index.html</loc></url>
+</urlset>
